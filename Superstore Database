@@ -1,0 +1,14 @@
+SELECT *
+FROM superstore
+ORDER BY price;
+--create a stat
+SELECT SUM(price)
+FROM superstore;
+--price for items in Kitchen Supplies
+SELECT SUM(price)
+FROM superstore
+WHERE category='Kitchen Supplies';
+--how many cutlery sets are in inventory
+SELECT stock_quantity
+FROM superstore
+WHERE item_name='Cutlery Set';
