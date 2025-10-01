@@ -1,4 +1,4 @@
->(!TIP)
+>[!TIP]
 >Read This First
 >
 >
